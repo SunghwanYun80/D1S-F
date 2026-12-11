@@ -1,0 +1,46 @@
+# Developer: Sunghwan Yun
+# Institution: KAERI
+cff-version: 1.2.0
+message: "If you use D1S-F, please cite it as below. D1S-F is based on OpenMC; please also cite the OpenMC article listed under references."
+type: software
+title: "D1S-F"
+abstract: "D1S-F 1.0.1, based on OpenMC 0.15.3. D1S-F extends the direct one-step method (D1S) to fission products and the decay chains of reaction products."
+version: "1.0.1"
+date-released: 2026-12-11
+authors:
+  - family-names: Yun
+    given-names: Sunghwan
+    email: syun@kaeri.re.kr
+    affiliation: "Korea Atomic Energy Research Institute (KAERI)"
+license: MIT
+repository-code: "https://github.com/SunghwanYun80/D1S-F"
+references:
+  - type: article
+    authors:
+      - family-names: Romano
+        given-names: Paul K.
+        orcid: "https://orcid.org/0000-0002-1147-045X"
+      - family-names: Horelik
+        given-names: Nicholas E.
+      - family-names: Herman
+        given-names: Bryan R.
+      - family-names: Nelson
+        given-names: Adam G.
+        orcid: "https://orcid.org/0000-0002-3614-0676"
+      - family-names: Forget
+        given-names: Benoit
+        orcid: "https://orcid.org/0000-0003-1459-7672"
+      - family-names: Smith
+        given-names: Kord
+    title: "OpenMC: A state-of-the-art Monte Carlo code for research and development"
+    journal: Annals of Nuclear Energy
+    publisher:
+      name: Elsevier
+    volume: 82
+    start: 90
+    end: 97
+    year: 2015
+    month: 8
+    issn: 0306-4549
+    doi: 10.1016/j.anucene.2014.07.048
+    url: "https://doi.org/10.1016/j.anucene.2014.07.048"
